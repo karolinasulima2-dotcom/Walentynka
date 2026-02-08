@@ -1,0 +1,49 @@
+3"}
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Dla Ciebie ❤️</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+background:#ffe6f0;
+margin-top:100px;
+overflow:hidden;
+}
+h1{font-size:40px;}
+button{
+padding:15px 30px;
+font-size:20px;
+margin:20px;
+cursor:pointer;
+border:none;
+border-radius:10px;
+}
+#yes{background:#ff4d88;color:white;}
+#no{position:absolute;background:#ccc;}
+</style>
+</head>
+<body>
+
+<h1>💖 Zostaniesz moją Walentynką? 💖</h1>
+
+<button id="yes" onclick="yesClick()">TAK 💘</button>
+<button id="no" onmouseover="moveNo()">NIE 💔</button>
+
+<script>
+function yesClick(){
+document.body.innerHTML =
+"<h1>YEEES ❤️</h1><p>Kocham Cię 💌</p>";
+}
+
+function moveNo(){
+const btn=document.getElementById("no");
+btn.style.top=Math.random()*80+"%";
+btn.style.left=Math.random()*80+"%";
+}
+</script>
+
+</body>
+</
